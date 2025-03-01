@@ -10,3 +10,5 @@ CNOT minimal circuit synthesis is the task of synthesizing an equivalent CNOT ci
 The complexity of this problem is yet to be fully characterized. 
 
 In our paper we approached the problem by means of Reinforcement Learning.
+
+When downloading the project, remember to unzip the data archive and put it 'at the same level' as the directories model and src. 
